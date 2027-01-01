@@ -1,0 +1,20 @@
+{
+ "id": "civilization-evolution",
+ "title": "Civilization Evolution",
+ "slug": "civilization-evolution",
+ "order": 13,
+ "tagline": "Guide one people through the ages.",
+ "category": "Progression Universe",
+ "tags": [
+  "Strategy",
+  "Incremental"
+ ],
+ "version": "0.0.0",
+ "status": "planned",
+ "android_package": "com.baniantree.civilizationevolution",
+ "platforms": [],
+ "languages": [
+  "en"
+ ],
+ "accessibility": []
+}
