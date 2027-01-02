@@ -4,6 +4,56 @@
    "size": "1536x1024",
    "transparent": false,
    "prompt": "Create an image, landscape 3:2 (1536x1024). Key art for a game called Civilization Evolution: a spiral stone stairway rising through the centre, each broad step holding one great discovery: a campfire with stone tools, golden wheat and clay pots, a wooden wheel, a blank clay tablet with a reed pen, a brass astrolabe, a steam engine, a glowing computer chip, and at the top a rocket launching into a starry dawn sky. Main subject centred, with spare room at left and right. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, warm key light from upper left, cool rim light, crisp silhouettes, saturated but natural colours. No people, no hands, no text, no letters, no logos, no watermark."
+  },
+  "civ-people": {
+   "size": "1536x1024",
+   "transparent": true,
+   "prompt": "Create an image, landscape 1536x1024, fully transparent background. A game sprite sheet: exactly 12 separate cute cartoon animal characters standing upright on two legs in a strict grid of 4 columns and 3 rows, each centred in its cell, same visual size, clear empty space between them, nothing touching. Full body, three-quarter view facing RIGHT, big friendly eyes. The same three animals at four times in history. Row 1, a brown bear who looks after food: in a simple leaf and hide wrap with a basket of berries; as an ancient farmer in a linen tunic with a sickle and wheat; as a baker of the year 1900 with apron, cap and bread; as a future gardener in a white and green suit with a glass plant pot. Row 2, an orange fox who looks for knowledge: in a hide wrap holding a burning torch; as an ancient scholar in a robe with a clay tablet; as an inventor of the year 1900 with waistcoat, round glasses and a brass gear; as a scientist in a white space suit without helmet holding a tablet computer. Row 3, a white rabbit who makes culture: in a hide wrap with a bone flute; as an ancient musician in a colourful robe with a harp; as a violin player of the year 1900 in a red coat; as a future artist with headphones and a glowing paint brush. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, light from above, crisp silhouettes, saturated but natural colours. No people, no text, no letters, no grid lines, no ground shadows, no watermark."
+  },
+  "civ-finds1": {
+   "size": "1536x1024",
+   "transparent": true,
+   "prompt": "Create an image, landscape 1536x1024, fully transparent background. A game sprite sheet: exactly 12 separate objects that show human discoveries in a strict grid of 4 columns and 3 rows, each centred in its cell, same visual size, clear empty space between them, nothing touching. Row 1: a small camp fire with logs; a flat rock with a red ochre painting of a wild pig; an ancient flute made of bone; a simple round clay pot. Row 2: a bundle of golden wheat; a bowl of rice grains with a green rice plant; three colourful maize cobs; a branch of white cotton with a spindle. Row 3: a solid wooden cart wheel; a clay tablet with small wedge shaped marks; a piece of brick water channel with flowing water; a stone slab with simple ancient picture signs. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, light from above, crisp silhouettes, saturated but natural colours. No people, no text, no letters, no grid lines, no ground shadows, no watermark."
+  },
+  "civ-finds2": {
+   "size": "1536x1024",
+   "transparent": true,
+   "prompt": "Create an image, landscape 1536x1024, fully transparent background. A game sprite sheet: exactly 12 separate objects that show human discoveries in a strict grid of 4 columns and 3 rows, each centred in its cell, same visual size, clear empty space between them, nothing touching. Row 1: a stack of handmade paper sheets with a brush; a golden round ring like a big zero lying on a palm leaf manuscript; an old brass balance scale; an antique magnetic compass in a wooden bowl. Row 2: an old iron and brass steam engine with a flywheel; a glass vaccine bottle with a syringe; an early battery made of a tall stack of copper and zinc discs; an early wooden and cloth biplane aeroplane. Row 3: a large old transistor, a small metal can with three legs on a circuit board; a shiny round satellite ball with four long antennas; a blue globe wrapped in glowing connected lines; a space station with big solar panels. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, light from above, crisp silhouettes, saturated but natural colours. No people, no text, no letters, no grid lines, no ground shadows, no watermark."
+  },
+  "civ-fire": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: a prehistoric camp place at dusk in an African savanna, seen straight on; the lower half is a broad, flat, empty ground of packed earth and short grass; a big rock shelter cave at the left edge, acacia trees at the right edge, far blue hills and an orange sunset sky. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, bright cheerful light, saturated but natural colours. No people, no animals, no text, no letters, no signs, no watermark."
+  },
+  "civ-farm": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: an early farming village on a river plain in bright morning light, seen straight on; the lower half is a broad, flat, empty ground of packed earth; round mud brick houses at the left edge, golden and green fields, a river and a few trees at the right edge and in the distance. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, bright cheerful light, saturated but natural colours. No people, no animals, no text, no letters, no signs, no watermark."
+  },
+  "civ-city": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: a square in an ancient river city of baked brick, seen straight on in warm sunlight; the lower half is a broad, flat, empty paved ground; brick houses with flat roofs at the left edge, a stepped temple tower and date palms at the right edge, a blue sky. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, bright cheerful light, saturated but natural colours. No people, no animals, no text, no letters, no signs, no watermark."
+  },
+  "civ-learn": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: the courtyard of a great medieval place of learning, seen straight on in golden afternoon light; the lower half is a broad, flat, empty patterned stone floor; arches, shelves of scrolls and hanging lanterns at the left edge, a dome, a small observatory and a harbour with sailing ships at the right edge. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, bright cheerful light, saturated but natural colours. No people, no animals, no text, no letters, no signs, no watermark."
+  },
+  "civ-steam": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: a square in an industrial city around the year 1900, seen straight on in soft morning light; the lower half is a broad, flat, empty cobbled ground; red brick factories with chimneys and an iron railway bridge at the left edge, street lamps, a large glass hall and a small airship in the sky at the right edge. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, bright cheerful light, saturated but natural colours. No people, no animals, no text, no letters, no signs, no watermark."
+  },
+  "civ-space": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: a bright future space harbour, seen straight on at blue evening; the lower half is a broad, flat, empty smooth white ground with thin glowing lines; green garden towers and a round observatory at the left edge, a tall white rocket on its launch tower at the right edge, stars and the Moon in the sky. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, bright cheerful light, saturated but natural colours. No people, no animals, no text, no letters, no signs, no watermark."
+  },
+  "civ-map": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A flat, simple map of the whole world for a game, equirectangular projection with accurate continent shapes, the whole world from the left edge to the right edge, North at the top, Africa and Europe in the middle. Land in warm parchment beige with soft green and brown relief, sea in calm teal blue. Painterly, clean, uncluttered. No text, no letters, no borders, no lines, no compass, no ships, no watermark."
   }
  }
 }

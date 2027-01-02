@@ -1,0 +1,429 @@
+{
+ "kinds": [
+  "food",
+  "mind",
+  "art"
+ ],
+ "ages": [
+  {
+   "id": "fire",
+   "scene": "fire",
+   "look": 1
+  },
+  {
+   "id": "farm",
+   "scene": "farm",
+   "look": 2
+  },
+  {
+   "id": "city",
+   "scene": "city",
+   "look": 2
+  },
+  {
+   "id": "learn",
+   "scene": "learn",
+   "look": 2
+  },
+  {
+   "id": "steam",
+   "scene": "steam",
+   "look": 3
+  },
+  {
+   "id": "space",
+   "scene": "space",
+   "look": 4
+  }
+ ],
+ "finds": [
+  {
+   "id": "fire",
+   "mix": [
+    5,
+    3,
+    1
+   ],
+   "at": [
+    0.535,
+    0.76
+   ]
+  },
+  {
+   "id": "painting",
+   "mix": [
+    1,
+    2,
+    6
+   ],
+   "at": [
+    0.84,
+    0.58
+   ]
+  },
+  {
+   "id": "flute",
+   "mix": [
+    1,
+    3,
+    5
+   ],
+   "at": [
+    0.488,
+    0.265
+   ]
+  },
+  {
+   "id": "pot",
+   "mix": [
+    4,
+    3,
+    3
+   ],
+   "at": [
+    0.832,
+    0.385
+   ]
+  },
+  {
+   "id": "wheat",
+   "mix": [
+    7,
+    2,
+    1
+   ],
+   "at": [
+    0.592,
+    0.345
+   ]
+  },
+  {
+   "id": "rice",
+   "mix": [
+    6,
+    3,
+    1
+   ],
+   "at": [
+    0.842,
+    0.362
+   ]
+  },
+  {
+   "id": "maize",
+   "mix": [
+    5,
+    4,
+    1
+   ],
+   "at": [
+    0.165,
+    0.42
+   ]
+  },
+  {
+   "id": "cotton",
+   "mix": [
+    3,
+    3,
+    4
+   ],
+   "at": [
+    0.665,
+    0.365
+   ]
+  },
+  {
+   "id": "wheel",
+   "mix": [
+    3,
+    6,
+    1
+   ],
+   "at": [
+    0.602,
+    0.362
+   ]
+  },
+  {
+   "id": "writing",
+   "mix": [
+    1,
+    6,
+    3
+   ],
+   "at": [
+    0.612,
+    0.378
+   ]
+  },
+  {
+   "id": "drain",
+   "mix": [
+    5,
+    4,
+    1
+   ],
+   "at": [
+    0.668,
+    0.392
+   ]
+  },
+  {
+   "id": "alphabet",
+   "mix": [
+    1,
+    5,
+    4
+   ],
+   "at": [
+    0.563,
+    0.387
+   ]
+  },
+  {
+   "id": "paper",
+   "mix": [
+    2,
+    4,
+    4
+   ],
+   "at": [
+    0.815,
+    0.335
+   ]
+  },
+  {
+   "id": "zero",
+   "mix": [
+    1,
+    7,
+    2
+   ],
+   "at": [
+    0.69,
+    0.415
+   ]
+  },
+  {
+   "id": "algebra",
+   "mix": [
+    1,
+    6,
+    3
+   ],
+   "at": [
+    0.603,
+    0.352
+   ]
+  },
+  {
+   "id": "compass",
+   "mix": [
+    3,
+    5,
+    2
+   ],
+   "at": [
+    0.828,
+    0.35
+   ]
+  },
+  {
+   "id": "steam",
+   "mix": [
+    4,
+    5,
+    1
+   ],
+   "at": [
+    0.452,
+    0.24
+   ]
+  },
+  {
+   "id": "vaccine",
+   "mix": [
+    4,
+    5,
+    2
+   ],
+   "at": [
+    0.447,
+    0.232
+   ]
+  },
+  {
+   "id": "battery",
+   "mix": [
+    1,
+    7,
+    2
+   ],
+   "at": [
+    0.49,
+    0.303
+   ]
+  },
+  {
+   "id": "flight",
+   "mix": [
+    2,
+    5,
+    4
+   ],
+   "at": [
+    0.243,
+    0.335
+   ]
+  },
+  {
+   "id": "transistor",
+   "mix": [
+    1,
+    8,
+    2
+   ],
+   "at": [
+    0.256,
+    0.308
+   ]
+  },
+  {
+   "id": "satellite",
+   "mix": [
+    2,
+    6,
+    3
+   ],
+   "at": [
+    0.655,
+    0.25
+   ]
+  },
+  {
+   "id": "web",
+   "mix": [
+    1,
+    5,
+    5
+   ],
+   "at": [
+    0.481,
+    0.272
+   ]
+  },
+  {
+   "id": "station",
+   "mix": [
+    4,
+    5,
+    4
+   ],
+   "at": [
+    0.5,
+    0.06
+   ]
+  }
+ ],
+ "cost": 170,
+ "cost_growth": 1.82,
+ "golden_growth": 1.8,
+ "find_bonus": 0.22,
+ "age_bonus": 0.5,
+ "golden_bonus": 0.3,
+ "start_people": 6,
+ "ideas": 0.4,
+ "spill": 0.25,
+ "think": 0.8,
+ "upgrades": [
+  {
+   "id": "family",
+   "base_cost": 14,
+   "growth": 1.42
+  },
+  {
+   "id": "food",
+   "base_cost": 20,
+   "growth": 1.5
+  },
+  {
+   "id": "mind",
+   "base_cost": 20,
+   "growth": 1.5
+  },
+  {
+   "id": "art",
+   "base_cost": 20,
+   "growth": 1.5
+  },
+  {
+   "id": "wonder",
+   "base_cost": 60,
+   "growth": 2.6,
+   "max_level": 10
+  }
+ ],
+ "upgrade_power": 0.22,
+ "spark_every": 13.0,
+ "spark_time": 11.0,
+ "feast_every": 90.0,
+ "feast_time": 15.0,
+ "achievements": [
+  {
+   "id": "first",
+   "stat": "finds",
+   "goal": 1
+  },
+  {
+   "id": "farm",
+   "stat": "age",
+   "goal": 1
+  },
+  {
+   "id": "sparks",
+   "stat": "sparks",
+   "goal": 15
+  },
+  {
+   "id": "people",
+   "stat": "people",
+   "goal": 20
+  },
+  {
+   "id": "city",
+   "stat": "age",
+   "goal": 2
+  },
+  {
+   "id": "learn",
+   "stat": "age",
+   "goal": 3
+  },
+  {
+   "id": "half",
+   "stat": "finds",
+   "goal": 12
+  },
+  {
+   "id": "steam",
+   "stat": "age",
+   "goal": 4
+  },
+  {
+   "id": "space",
+   "stat": "age",
+   "goal": 5
+  },
+  {
+   "id": "all",
+   "stat": "finds",
+   "goal": 24
+  },
+  {
+   "id": "golden",
+   "stat": "golden",
+   "goal": 3
+  }
+ ]
+}

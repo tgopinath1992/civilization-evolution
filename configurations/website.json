@@ -3,8 +3,8 @@
   "slug": "civilization-evolution",
   "name": "Civilization Evolution",
   "tagline": "Guide one people through the ages.",
-  "description": "Guide one people through the ages. Discoveries come from many parts of the world, shown where and when they really happened.",
-  "overview": "Civilization Evolution is a planned game in the Progression Universe. Balance food, knowledge and culture to reach the next discovery. You climb step by step: first fire, farming, writing, industry, computing, space. What makes it different: discoveries come from many parts of the world, shown where and when they really happened. The game has not been built yet, so there is nothing to play or download, and details may change.",
+  "description": "Share your people between food, knowledge and culture, and bring 24 real discoveries to life in 3D, from fire to the space station.",
+  "overview": "A few friends stand round a dark shape. What is it? Every discovery needs its own mix of food, knowledge and culture, and while your people work, it fills with colour. Send one more to where help is missing, catch an idea when it floats by, and choose what comes next. Six ages follow each other, each with its own island: caves and mammoths, fields and oxen, stepped temples, domes and ships, a steam train, and rockets. Every discovery tells where and when it happened, and a map shows that ideas came from all over the world. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
   "category": "Progression Universe",
   "alsoIn": [
     "Strategy",
@@ -16,13 +16,34 @@
     "progression"
   ],
   "coverImage": "/games/civilization-evolution/card.jpg",
-  "screenshots": [],
+  "screenshots": [
+    {
+      "src": "/games/civilization-evolution/screen-desktop.jpg",
+      "alt": "Bears, foxes and rabbits work in front of huts and fields while a corn cob fills with colour",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/civilization-evolution/screen-desktop-2.jpg",
+      "alt": "Animals with glasses in the space age, with green towers and a globe of light",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/civilization-evolution/screen-phone.jpg",
+      "alt": "Bears, foxes and rabbits work in front of huts and fields while a corn cob fills with colour, on a phone",
+      "kind": "phone"
+    },
+    {
+      "src": "/games/civilization-evolution/screen-phone-2.jpg",
+      "alt": "Animals with glasses in the space age, with green towers and a globe of light, on a phone",
+      "kind": "phone"
+    }
+  ],
   "trailerUrl": null,
-  "gameUrl": null,
+  "gameUrl": "https://civilization-evolution-web.vercel.app",
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/civilization-evolution",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -32,7 +53,7 @@
   "difficulty": "Easy",
   "difficultyLevels": [],
   "featured": false,
-  "status": "coming-soon",
+  "status": "beta",
   "forKids": true,
   "ageRange": "9+",
   "devices": [
@@ -42,15 +63,33 @@
     "Desktop"
   ],
   "features": [
-    "From first fire to space",
-    "Real discoveries, where and when they happened",
-    "Balance food, knowledge and culture",
-    "Ideas from many parts of the world"
+    "Real 3D: drag to turn the view, pinch or scroll to come closer",
+    "24 real discoveries with a place, a time and a fact",
+    "Six ages, each with its own island",
+    "Share the people: too much of one thing is lost",
+    "Feasts, flying ideas and golden ages without an end",
+    "An autopilot you can switch on and off, and 1×, 2× and 4× speed",
+    "Saves on your device, with no login"
   ],
   "howToPlay": [
-    "Balance food, knowledge and culture to reach the next discovery.",
-    "First fire, farming, writing, industry, computing, space.",
-    "Discoveries come from many parts of the world, shown where and when they really happened."
+    "Tap a group, or its button, to send one more there.",
+    "The bright button shows what the idea needs most.",
+    "Tap the big picture to think along, and the small ones to choose the next idea. Drag to turn the island.",
+    "Catch the light bulb for ideas to spend.",
+    "When all four are found, go into the next age."
   ],
-  "accent": "#D98E4A"
+  "accent": "#D98E4A",
+  "iconImage": "/games/civilization-evolution/icon.jpg",
+  "supportUrl": "https://github.com/tgopinath1992/civilization-evolution/issues/new/choose",
+  "privacyUrl": "/privacy",
+  "releaseDate": "2027-01-02",
+  "releaseNotes": [
+    "First playable version, small on purpose."
+  ],
+  "accessibility": [
+    "Keyboard play",
+    "Less movement",
+    "High contrast",
+    "Larger text"
+  ]
 }
