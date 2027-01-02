@@ -61,7 +61,7 @@ def brand(cx, cy, side, wide, splash):
     save(Image.open(out / splash).convert("RGBA").resize((240, 240), Image.LANCZOS), "brand/splash.png")
 
 names = [f"{who}{age}" for who in ("food", "mind", "art") for age in (1, 2, 3, 4)]
-for im, n in zip(cells("civ-people.webp", 4, 3, 320, 4, low=True), names): save(im, f"people/{n}.webp", 90)
+# People are photographed from the 3D models now, see tools/build_icons.tscn.
 names = ["fire", "painting", "flute", "pot", "wheat", "rice", "maize", "cotton", "wheel", "writing", "drain", "alphabet"]
 for im, n in zip(cells("civ-finds1.webp", 4, 3, 288, 4), names): save(im, f"finds/{n}.webp", 90)
 names = ["paper", "zero", "algebra", "compass", "steam", "vaccine", "battery", "flight", "transistor", "satellite", "web", "station"]

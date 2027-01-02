@@ -182,7 +182,7 @@ func _land() -> void:
 	var rnd := RandomNumberGenerator.new()
 	rnd.seed = 11 + game.age
 	var green: Array = GREEN[now]
-	for i in 46:
+	for i in 16:
 		var a := i * 2.39996
 		var p := _round(a, rnd.randf_range(4.5, 7.6))
 		var free := true

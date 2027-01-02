@@ -19,22 +19,22 @@
   "screenshots": [
     {
       "src": "/games/civilization-evolution/screen-desktop.jpg",
-      "alt": "Bears, foxes and rabbits work in front of huts and fields while a corn cob fills with colour",
+      "alt": "People work in front of huts and fields while a corn cob fills with colour",
       "kind": "desktop"
     },
     {
       "src": "/games/civilization-evolution/screen-desktop-2.jpg",
-      "alt": "Animals with glasses in the space age, with green towers and a globe of light",
+      "alt": "People with glasses in the space age, with green towers and a globe of light",
       "kind": "desktop"
     },
     {
       "src": "/games/civilization-evolution/screen-phone.jpg",
-      "alt": "Bears, foxes and rabbits work in front of huts and fields while a corn cob fills with colour, on a phone",
+      "alt": "People work in front of huts and fields while a corn cob fills with colour, on a phone",
       "kind": "phone"
     },
     {
       "src": "/games/civilization-evolution/screen-phone-2.jpg",
-      "alt": "Animals with glasses in the space age, with green towers and a globe of light, on a phone",
+      "alt": "People with glasses in the space age, with green towers and a globe of light, on a phone",
       "kind": "phone"
     }
   ],
@@ -43,7 +43,7 @@
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/civilization-evolution",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -84,6 +84,7 @@
   "privacyUrl": "/privacy",
   "releaseDate": "2027-01-02",
   "releaseNotes": [
+    "Your people are now human, with new clothes and tools in every age. The island is calmer.",
     "First playable version, small on purpose."
   ],
   "accessibility": [
