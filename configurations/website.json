@@ -1,0 +1,56 @@
+{
+  "id": "p13",
+  "slug": "civilization-evolution",
+  "name": "Civilization Evolution",
+  "tagline": "Guide one people through the ages.",
+  "description": "Guide one people through the ages. Discoveries come from many parts of the world, shown where and when they really happened.",
+  "overview": "Civilization Evolution is a planned game in the Progression Universe. Balance food, knowledge and culture to reach the next discovery. You climb step by step: first fire, farming, writing, industry, computing, space. What makes it different: discoveries come from many parts of the world, shown where and when they really happened. The game has not been built yet, so there is nothing to play or download, and details may change.",
+  "category": "Progression Universe",
+  "alsoIn": [
+    "Strategy",
+    "Kids & Educational"
+  ],
+  "tags": [
+    "strategy",
+    "incremental",
+    "progression"
+  ],
+  "coverImage": "/games/civilization-evolution/card.jpg",
+  "screenshots": [],
+  "trailerUrl": null,
+  "gameUrl": null,
+  "googlePlayUrl": null,
+  "appStoreUrl": null,
+  "sourceUrl": "https://github.com/tgopinath1992/civilization-evolution",
+  "version": "0.0.0",
+  "updatedDate": "2027-01-02",
+  "playerMode": [
+    "single"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 1,
+  "difficulty": "Easy",
+  "difficultyLevels": [],
+  "featured": false,
+  "status": "coming-soon",
+  "forKids": true,
+  "ageRange": "9+",
+  "devices": [
+    "Web",
+    "Mobile web",
+    "Tablet",
+    "Desktop"
+  ],
+  "features": [
+    "From first fire to space",
+    "Real discoveries, where and when they happened",
+    "Balance food, knowledge and culture",
+    "Ideas from many parts of the world"
+  ],
+  "howToPlay": [
+    "Balance food, knowledge and culture to reach the next discovery.",
+    "First fire, farming, writing, industry, computing, space.",
+    "Discoveries come from many parts of the world, shown where and when they really happened."
+  ],
+  "accent": "#D98E4A"
+}
